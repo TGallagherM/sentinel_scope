@@ -2,3 +2,4 @@ requests==2.34.2
 schedule==1.2.2
 fastapi==0.138.0
 psutil==7.2.2
+uvicorn
