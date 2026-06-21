@@ -50,7 +50,7 @@ def main():
     poll_metrics()
 
     # Configure the 1-hour scheduling interval
-    schedule.every(1).hours.do(poll_metrics())
+    schedule.every(1).hours.do(poll_metrics)
 
     while True:
         schedule.run_pending()
