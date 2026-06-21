@@ -1,14 +1,22 @@
+import os
 import time
 import json
 import requests
 import schedule
 
 # List your target nodes running the agent script here
+# Retrieve IP and Port separately from .env
+target_ip = os.environ.get("TARGET_HOST_IP")
+target_port = os.environ.get("TARGET_HOST_PORT")
+
+target_url = f"http://{target_ip}:{target_port}"
+
 TARGET_COMPUTERS = [
-    "http://192.168.1.50:8000",  # Linux Bare Metal
-    #"http://192.168.1.50:8000",  # Windows Bare Metal
-    #"http://192.168.1.60:8000",  # Linux VM
-    #"http://192.168.1.70:8000"  # Container Instance
+
+    # "http://192.168.1.50:8000",  # Linux Bare Metal
+    # "http://192.168.1.50:8000",  # Windows Bare Metal
+    # "http://192.168.1.60:8000",  # Linux VM
+    # "http://192.168.1.70:8000"  # Container Instance
 ]
 
 
