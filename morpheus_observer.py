@@ -51,11 +51,12 @@ def main():
 
     # Configure the 1-hour scheduling interval
     schedule.every(1).hours.do(poll_metrics)
-
-    while True:
-        schedule.run_pending()
-        time.sleep(1)
-
+    try:
+        while True:
+            schedule.run_pending()
+            time.sleep(1)
+    except KeyboardInterrupt:
+        print("\n[INFO] Monitor process stopped cleanly by user.")
 
 if __name__ == "__main__":
     main()
