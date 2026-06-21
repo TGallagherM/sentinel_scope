@@ -11,7 +11,7 @@ import schedule
 target_ip = os.environ.get("TARGET_HOST_IP")
 target_port = os.environ.get("TARGET_HOST_PORT")
 
-target_url_1 = f"https://{target_ip}:{target_port}"
+target_url_1 = f"http://{target_ip}:{target_port}"
 
 TARGET_COMPUTERS = [
     target_url_1,
